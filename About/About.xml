@@ -3,27 +3,35 @@
   <name>Lilly Plants Patch</name>
   <packageId>Lilly.PlantsPatch</packageId>
   <author>Lilly</author>
-  <url>https://github.com/lilly1987</url>
-  <supportedVersions>
-    <li>1.6</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/PlantsPatch</url>
+  <supportedVersions><li>1.6</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-    </li>
-    <!-- <li> -->
-      <!-- <packageId>Mlie.CaptureThem</packageId> -->
-    <!-- </li> -->
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
   </modDependencies>
-  <loadAfter>
-    <!-- <li>Mlie.CaptureThem</li> -->
-    <li>brrainz.harmony</li>
-  </loadAfter>
-  <description>나무 종류별로 성장기간(growDays)과 수확량(harvestYield)을 모드 설정에서 조절합니다.
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>나무 종류별 성장 기간과 수확량을 모드 옵션에서 직접 조정하는 모드입니다. 다른 식물 속성은 변경하지 않고, 나무의 growDays와 harvestYield 두 값만 관리합니다.
 
-종류별 값을 직접 바꾸거나 배율을 일괄 적용할 수 있고, 원래 값으로 초기화할 수도 있습니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.8</modVersion>
+[주요 기능]
+• 나무 목록: 게임에 등록된 나무 ThingDef를 대상으로 목록을 표시합니다. 각 행에서 나무 이름, 성장 일수(growDays), 수확량(harvestYield)을 확인할 수 있습니다.
+• 개별 값 편집: 각 나무의 성장 일수와 수확량을 숫자로 직접 입력할 수 있습니다. 각 값 옆의 reset 버튼은 해당 항목을 처음 로드했을 때의 원본 값으로 되돌립니다.
+• 성장 기간 일괄 조정: 목록 상단의 일괄 적용 버튼으로 모든 나무의 성장 기간을 원본값으로 초기화하거나 x2, x1.25, x0.75, x0.25 배율로 조정할 수 있습니다.
+• 수확량 일괄 조정: 별도의 버튼 묶음으로 모든 나무의 수확량을 원본값으로 초기화하거나 x2, x1.25, x0.75, x0.25 배율로 조정할 수 있습니다.
+• 값 저장: 나무별 조정값은 모드 설정에 저장되며, 저장된 설정에 따라 게임의 나무 Def 속성에 반영됩니다.
+
+[적용 범위 및 주의]
+• 이 모드는 나무만 대상으로 합니다. 지면 식물이나 기타 작물의 성장값을 조정하려면 별도 모드를 사용해야 합니다.
+• 성장 일수와 수확량은 서로 독립적으로 조정됩니다. 수확량 배율은 성장 속도나 다른 식물 속성을 변경하지 않습니다.
+• Harmony가 모드 의존성으로 선언되어 있습니다.
+
+English
+A RimWorld mod that lets you edit the growth duration and harvest yield of each tree separately.
+
+The Mod Settings window lists tree ThingDefs and provides numeric fields for **growDays** and **harvestYield**. Each field has its own reset button that restores the original value.
+
+Two independent bulk-control groups are available: one for growth duration and one for harvest yield. Each group can restore the original values or apply x2, x1.25, x0.75, or x0.25 multipliers to all listed trees. Per-tree values are saved in mod settings and applied to the corresponding plant definitions.
+
+This mod only edits trees and only changes these two properties. It does not configure ground plants or other plant attributes. Harmony is declared as a mod dependency.
+
+More details &amp; source code: https://github.com/RimWorldLilly/PlantsPatch#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.9</modVersion>
 </ModMetaData>
