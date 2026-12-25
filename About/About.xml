@@ -32,6 +32,16 @@ Two independent bulk-control groups are available: one for growth duration and o
 
 This mod only edits trees and only changes these two properties. It does not configure ground plants or other plant attributes. Harmony is declared as a mod dependency.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/PlantsPatch/blob/master/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/PlantsPatch/blob/master/LICENSE
+
 More details &amp; source code: https://github.com/RimWorldLilly/PlantsPatch#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.9</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.10</modVersion>
 </ModMetaData>
